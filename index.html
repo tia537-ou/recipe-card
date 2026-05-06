@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Recipe page</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+ 
+    body{
+     padding: 40px 16px;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+       background: hsl(30, 54%, 90%);
+        box-sizing: border-box;
+    }
+ 
+ .card{
+  background: white;
+  border-radius: 16px;
+   max-width: 600px;
+  width: 100%;
+overflow: hidden;
+ padding-bottom: 32px;
+
+ }
+.hero {
+  padding: 0 0 16px 0;
+}
+ .hero img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px 12px 0 0;
+}
+
+.prep-box {
+  background: hsl(330, 100%, 98%);
+  border-radius: 12px;
+  padding: 24px 32px;
+  margin: 16px 32px;
+}
+
+.prep-box .text {
+  font-weight: bold;
+  color: hsl(332, 51%, 32%);
+  display: block;
+  margin-bottom: 12px;
+}
+ 
+.card h1 {
+  color: hsl(24, 5%, 18%);
+  font-family: 'Young Serif', serif;
+}
+
+
+
+table {
+  width: calc(100% - 64px);
+  border-collapse: collapse;
+  margin: 0 32px;
+}
+
+table td {
+  padding: 12px 0;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+table td:last-child {
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+}
+
+.card h3 {
+  color: hsl(14, 45%, 36%);
+  padding: 0 32px;
+}
+
+.card ul, .card ol {
+  padding-left: 64px;
+  padding-right: 32px;
+}
+
+.card p {
+  padding: 0 32px;
+}
+
+.card hr {
+  margin: 24px 32px;
+  border: none;
+  border-top: 1px solid hsl(30, 18%, 87%);
+}
+
+
+
+.attribution {
+  padding: 24px 32px;
+}
+.card li span {
+  font-weight: bold;
+  color: hsl(14, 31%, 27%);
+}
+
+.card ol li {
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <header class="hero">
+  <img src="assets/images/image-omelette.jpeg">
+
+ <h1>Simple Omelette Recipe</h1>
+
+  <p>An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+  to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+</header>
+
+<div class="prep-box">
+  <span class="text">Preparation time</span>
+  
+<ul>
+ <li><span>Total:</span> Approximately 10 minutes</li>
+ <li><span> Preparations:</span> 5 minutes</li>
+  <li><span>Cooking: 5</span> minutes</li>
+</ul>
+</div>
+
+  <h3>Ingredients</h3>
+<ul>
+  <li>2-3 large eggs</li>
+ <li>Salt, to tastel</li>
+ <li> Pepper, to taste</li>
+  <li>1 tablespoon of butter or oil</li>
+  <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+</ul>
+
+  <h3>Instructions</h3>
+<ol>
+<li><span> Beat the eggs:</span> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+  You can add a tablespoon of water or milk for a fluffier texture.</li>
+
+  <li><span>Heat the pan:</span> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+
+  <li><span>Cook the omelette:</span> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+  the eggs evenly coat the surface.
+</li>
+
+ <li><span> Add fillings (optional):</span> When the eggs begin to set at the edges but are still slightly runny in the 
+  middle, sprinkle your chosen fillings over one half of the omelette.</li>
+
+ <li><span> Fold and serve:</span> As the omelette continues to cook, carefully lift one edge and fold it over the 
+  fillings. Let it cook for another minute, then slide it onto a plate.</li>
+
+ <li> <span>Enjoy:</span> Serve hot, with additional salt and pepper if needed.</li>
+</ol>
+
+<hr>
+
+  <h3>Nutrition</h3>
+
+ <p>The table below shows nutritional values per serving without the additional fillings.</p>
+ 
+<table>
+  <tr>
+    <td>Calories</td>
+    <td>277kcal</td>
+  </tr>
+  <tr>
+    <td>Carbs</td>
+    <td>0g</td>
+  </tr>
+
+  <tr>
+  <td>Fat</td>
+  <td>22g</td>
+</tr>
+<tr>
+  <td>Protein</td>
+  <td>20g</td>
+</tr>
+
+</table>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Normicea Graham</a>.
+  </footer>
+
+    </section>
+  </main>
+
+ 
+</body>
+</html>
